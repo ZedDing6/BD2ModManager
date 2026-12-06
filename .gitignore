@@ -1,0 +1,10 @@
+build/
+dist/
+bundle/
+downloads/
+upstream-sources/
+Manager/
+packages/
+*.log
+__pycache__/
+.DS_Store

@@ -1,0 +1,29 @@
+[
+  {
+    "name": "BD2ModManager-4.4.1-portable.exe",
+    "url": "https://github.com/bruhnn/BD2ModManager/releases/download/v4.4.1/BD2ModManager_4.4.1-Windows-portable.exe",
+    "sha256": "753b21a825d450f1d1d7483bae57655f34f4c6dbecebce9c01d6a3aaaf290ad9",
+    "bytes": 50385920
+  },
+  {
+    "name": "BD2ModManager-4.4.1-source.zip",
+    "url": "https://codeload.github.com/bruhnn/BD2ModManager/zip/8464a9d3c445f6fc0a24963545b8e9d82695d391",
+    "sha256": "c1c3d44c213f412a6c4b155e91f2b2b831b395e86ae8c4a6cde948cc76b15689",
+    "bytes": 33593371
+  },
+  {
+    "name": "BepInEx.ConfigurationManager.BepInEx5_v18.2.zip",
+    "sha256": "0ee7fc01aad3488a94d69755b66567ba2d22ebfbe61947a1aa0e7b3b2a9bd80a",
+    "bytes": 43584
+  },
+  {
+    "name": "BepInEx_x64_5.4.22.0.zip",
+    "sha256": "4c149960673f0a387ba7c016c837096ab3a41309d9140f88590bb507c59eda3f",
+    "bytes": 622553
+  },
+  {
+    "name": "BrownDustX-2.40.16.1.zip",
+    "sha256": "01f2a0f2d3acac7ad5e5774e83aa969eeeb8f3fe8a408334de36646f8795cef9",
+    "bytes": 350380
+  }
+]

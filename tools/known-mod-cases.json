@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Emma艾玛校园女王 立绘",
+    "json_name": "char101302.json",
+    "json_sha256": "eac6e6d89e017bc3f7476f5bc54d83eca8186e8274894146c3ff91b032c7c9c0",
+    "skel_name": "char101302.skel",
+    "skel_sha256": "1cba604f36cc7e694800592fb294c39b24248b231e1c0b860c9c0e99e77365e4",
+    "atlas_name": "char101302.atlas",
+    "atlas_sha256": "0ed030c9329689c08dfc0e65672e2b310cc6111caffc5c3ea6c7786ccdcc326e",
+    "version": "4.2.43",
+    "animations": 6
+  },
+  {
+    "name": "Liberta黎维塔享乐主义者 约会",
+    "json_name": "illust_dating14.json",
+    "json_sha256": "fe03a880ba21a298f82d58aae6736fe3c11744c0c35b4f6f891e3563f0d5b8a4",
+    "skel_name": "illust_dating14.skel",
+    "skel_sha256": "88c7e91f29b6cb2498c651bb7486d3690b4f3728c73f592437d741441c317b17",
+    "atlas_name": "illust_dating14.atlas",
+    "atlas_sha256": "0a52e0750c3666cce01f1b58aaba7735cc8d0207ea0391684eda1f0ad178f556",
+    "version": "4.2.43",
+    "animations": 71
+  },
+  {
+    "name": "Wilhelmina威廉明娜银雪凝光女王 技能",
+    "json_name": "cutscene_char067604.json",
+    "json_sha256": "2ceb8050c406a71161c3e1b60d09636579ef3ecf88ebdecaa792104874e334a2",
+    "skel_name": "cutscene_char067604.skel",
+    "skel_sha256": "82bf68be15145c94172dc10caf2ff36e8c9bd229a0269e48cf609a91112edd3b",
+    "atlas_name": "cutscene_char067604.atlas",
+    "atlas_sha256": "176fd645941694dee115ed1667a7c3848b2aa76bc79d255e19bb64cd9bc57d6c",
+    "version": "4.2.43",
+    "animations": 6
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "game_version": "2.40.16",
+  "client": "standalone-windows-x64",
+  "game_assembly_sha256": "1f4c8dde23cdb1f2492a47c16bf81d58e65dc8d485aa8123e579545d659be361",
+  "plugin_version": "2.40.16.1",
+  "plugin_sha256": "35003486be29a91c870faee1800eb898d0f5bb91d6bafe87a0e818845f8cc111",
+  "baseline_archive_sha256": "0fec9f5e79c4f5b54f3e98cf8cb159873b9f7b7511e09c01d06a4245f7872fda",
+  "baseline_plugin_sha256": "9ec822d5154094a7988f670324028846833bb700dd90a617cff62eced61e5fb5"
+}
